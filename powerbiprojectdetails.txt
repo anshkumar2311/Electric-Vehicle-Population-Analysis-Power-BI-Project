@@ -1,0 +1,18 @@
+DATA SET LINK: 
+ https://data.wa.gov/api/views/f6w7-q2d2/rows.csv?accessType=DOWNLOAD
+
+PROJECT TITLE:
+USA-ELECTRIC VEHICLE POPULATION
+
+OBJECTIVES: 
+✅ 10 Dashboard Objectives for Air Quality Dataset
+1.	To analyze the overall distribution of electric vehicles across different states and cities.
+	2.	To identify the most popular electric vehicle models based on total registrations.
+	3.	To analyze the top electric vehicle manufacturers and their market presence.
+	4.	To study electric vehicle adoption trends over the years using model year analysis.
+	5.	To evaluate vehicle performance using average electric range as a key performance indicator.
+	6.	To compare electric vehicle types (BEV and PHEV) based on count and electric range.
+	7.	To analyze the impact of CAFV eligibility on electric vehicle distribution.
+	8.	To provide interactive filtering options for detailed exploration by state, city, model year, vehicle type, and CAFV eligibility.
+	9.	To transform and clean raw data to improve data accuracy and visualization quality.
+	10.	To present insights through an interactive Power BI dashboard that supports data-driven understanding of electric vehicle trends.
